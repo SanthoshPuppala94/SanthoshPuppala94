@@ -55,6 +55,15 @@ A mock banking letter-generation assistant using a **LangGraph supervisor** that
 
 ---
 
+### 📚 [Grade 7 AI Study Buddy](https://github.com/SanthoshPuppala94/grade7-ai-study-buddy)
+> Multimodal RAG tutor for Grade 7 students across textbook subjects
+
+An education-focused AI tutor that indexes Grade 7 study material, extracts text and images from PDFs using **PyMuPDF**, captions images with page context through a vision-model boundary, and answers student questions with citations, related images, and practice questions.
+
+`Python` `FastAPI` `LangGraph` `RAG` `PyMuPDF` `Vision Captioning` `Vector Search` `pytest`
+
+---
+
 ### 🤖 [MCP DeepAgent Workbench](https://github.com/SanthoshPuppala94/mcp-deepagent-workbench)
 > Deep-agent workflow framework with MCP tool governance and persistent memory
 
